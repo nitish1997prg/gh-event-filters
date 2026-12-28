@@ -20,6 +20,7 @@ const HELP_ITEMS = [
 ];
 
 //Added a new comment here
+//Added another comment here
 
 function HelpArea() {
   return (
