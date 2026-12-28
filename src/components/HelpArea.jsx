@@ -19,6 +19,8 @@ const HELP_ITEMS = [
   },
 ];
 
+//Added a new comment here
+
 function HelpArea() {
   return (
     <section data-testid="help-area" id="help-area">
